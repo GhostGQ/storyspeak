@@ -38,7 +38,7 @@ const Footer = () => {
               <Link href='/blog'>Blog</Link>
             </li>
             <li>
-              <Link href='/contact'>Contact</Link>
+              <Link href='/contacts'>Contact</Link>
             </li>
           </ul>
         </div>

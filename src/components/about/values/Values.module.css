@@ -38,3 +38,9 @@
   color: #666666;
   line-height: 1.6;
 }
+
+@media (max-width: 768px) {
+  .valuesGrid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}
