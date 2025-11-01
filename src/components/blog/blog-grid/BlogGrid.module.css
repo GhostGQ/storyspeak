@@ -1,0 +1,121 @@
+.blogSection {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 96px 24px;
+}
+
+.blogGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 32px;
+}
+
+.blogCard {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.blogCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+.blogImage {
+  height: 220px;
+  background: linear-gradient(135deg, #00d9a3, #00b386);
+  position: relative;
+}
+
+.blogCard:nth-child(2) .blogImage {
+  background: linear-gradient(135deg, #8b5cf6, #6d48d8);
+}
+
+.blogCard:nth-child(3) .blogImage {
+  background: linear-gradient(135deg, #ff6b6b, #e14d4d);
+}
+
+.blogCard:nth-child(4) .blogImage {
+  background: linear-gradient(135deg, #ffa500, #e18500);
+}
+
+.blogCard:nth-child(5) .blogImage {
+  background: linear-gradient(135deg, #00d9a3, #00b386);
+}
+
+.blogCard:nth-child(6) .blogImage {
+  background: linear-gradient(135deg, #8b5cf6, #6d48d8);
+}
+
+.blogContent {
+  padding: 28px;
+}
+
+.blogMeta {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: #888888;
+}
+
+.blogCategory {
+  background: #f5f5f5;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.blogCard h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #000000;
+  line-height: 1.3;
+}
+
+.blogCard p {
+  font-size: 15px;
+  color: #666666;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.blogAuthor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #f5f5f5;
+}
+
+.authorAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00d9a3, #8b5cf6);
+}
+
+.authorInfo {
+  font-size: 14px;
+}
+
+.authorName {
+  font-weight: 600;
+  color: #000000;
+}
+
+.authorDate {
+  color: #888888;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .blogGrid {
+    grid-template-columns: 1fr;
+  }
+}

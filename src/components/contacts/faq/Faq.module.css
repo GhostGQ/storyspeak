@@ -1,0 +1,37 @@
+.faqSection {
+  max-width: 900px;
+  margin: 96px auto 0;
+  padding: 0 24px;
+}
+
+.faqHeader {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.faqHeader h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.faqItem {
+  background: #ffffff;
+  border: 2px solid #f5f5f5;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  padding: 24px;
+}
+
+.faqItem h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+.faqItem p {
+  color: #666666;
+  font-size: 15px;
+  line-height: 1.6;
+}

@@ -1,0 +1,26 @@
+.statsSection {
+  background: #000000;
+  color: #ffffff;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 48px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.statItem h3 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #00d9a3;
+  margin-bottom: 8px;
+}
+
+.statItem p {
+  font-size: 16px;
+  color: #cccccc;
+}

@@ -1,0 +1,43 @@
+.finalCta {
+  background: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 96px 24px;
+}
+
+.finalCta h2 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.finalCta p {
+  font-size: 18px;
+  color: #cccccc;
+  margin-bottom: 32px;
+}
+
+.btnCtaLarge {
+  background: #00d9a3;
+  color: #000000;
+  padding: 18px 48px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.btnCtaLarge:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 217, 163, 0.4);
+}
+
+.ctaNote {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #888888;
+}

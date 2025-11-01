@@ -1,0 +1,111 @@
+.storiesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.storyCard {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.storyCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+.storyImage {
+  height: 200px;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 16px;
+  animation: gradientShift 8s ease infinite;
+}
+
+.storyCard:nth-child(1) .storyImage {
+  animation-delay: 0s;
+}
+
+.storyCard:nth-child(2) .storyImage {
+  animation-delay: 2s;
+}
+
+.storyCard:nth-child(3) .storyImage {
+  animation-delay: 4s;
+}
+
+.storyCard:nth-child(4) .storyImage {
+  animation-delay: 6s;
+}
+
+.storyBadge {
+  background: rgba(255, 255, 255, 0.95);
+  color: #000000;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+}
+
+.storyContent {
+  padding: 24px;
+}
+
+.storyContent h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+.storyContent p {
+  color: #666666;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.storyMeta {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.storyMeta span {
+  font-size: 14px;
+  color: #888888;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.btnStory {
+  background: #000000;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.2s;
+}
+
+.btnStory:hover {
+  background: #00d9a3;
+  color: #000000;
+  transform: translateX(4px);
+}
+
+@media (min-width: 768px) {
+  .storiesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
